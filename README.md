@@ -1,7 +1,8 @@
 # Data-Modelling-Tweaking-Cleaning-of-Netflix-EDA-Dataset
  This Netflix Dataset has information about the TV shows and Movies available on Netflix from the year 2008 to 2021. Netflix is an application that keeps growing exponentially whole around the world and it is the most famous streaming platform.
 This Netflix Dataset has information about the TV shows and Movies available on Netflix from 2018 to 2021. This dataset collected from kaggle website for free.
-1. Data Decription:¶
+1. Data Decription:
+   
 This Netflix Dataset has information about the TV shows and Movies available on Netflix from the year 2008 to 2021. Netflix is an application that keeps growing exponentially whole around the world and it is the most famous streaming platform.
 
 This dataset collected from Netflix of different TV shows and Movies from the year 2008 to 2021.
@@ -17,8 +18,12 @@ rating: Gives information about the Movie or TV Show are in which category (eg l
 duration: Gives information about the duration of Movie or TV Show.
 listed_in: Gives information about the genre of Movie or TV Show.
 description: Gives information about the description of Movie or TV Show.
+
+
 1.1. Introduction
 This Exploratory Data Analysis is to practice Python skills learned till now on a structured data set including loading, inspecting, wrangling, exploring, and drawing conclusions from data. The notebook has observations with each step in order to explain thoroughly how to approach the data set. Based on the observation some questions also are answered in the notebook for the reference though not all of them are explored in the analysis.
+
+
 
 1.2 Data source and data set
 This Netflix Dataset has information about the TV shows and Movies available on Netflix from 2018 to 2021. This dataset collected from kaggle website for free.
